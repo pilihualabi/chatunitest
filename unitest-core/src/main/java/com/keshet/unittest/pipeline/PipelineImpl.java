@@ -72,7 +72,7 @@ public class PipelineImpl implements Pipeline {
         String phaseTypeString = config.getPhaseType();
 
         try {
-            PhaseType phaseType = PhaseType.valueOf(phaseTypeString); // todo 这里似乎如果没有找到枚举对象会直接崩溃
+            PhaseType phaseType = PhaseType.valueOf(phaseTypeString);
             switch (phaseType) {
                 case TESTPILOT:
                     return new TestPilotStrategy(config);
